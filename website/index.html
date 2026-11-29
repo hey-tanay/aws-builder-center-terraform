@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS Builder Center: earn 21 badges, unlock a free certification voucher</title>
+<meta name="description" content="Earn 21 badges on AWS Builder Center to unlock a free certification voucher. Publish unique articles, join hackathons and make wishes.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎟️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <nav aria-label="Main">
+    <a class="brand" href="#top"><span class="logo" aria-hidden="true"></span>Builder Center</a>
+    <ul>
+      <li><a href="#why">Why it helps</a></li>
+      <li><a href="#articles">Articles</a></li>
+      <li><a href="#hackathons">Hackathons</a></li>
+      <li><a href="#wishes">Wishes</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <button class="btn btn-sun nav-cta" type="button" data-open>Get the voucher</button>
+  </nav>
+</div></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-grid" id="top">
+      <div>
+        <h1>Earn 21 badges. Unlock a free AWS certification voucher.</h1>
+        <p class="lead">AWS Builder Center rewards the work good builders already do: publishing articles, joining hackathons and making wishes. Track your badges here and see exactly how close you are.</p>
+        <div class="cta-row">
+          <button class="btn btn-sun" type="button" data-open>How the voucher works</button>
+          <a class="btn" href="https://builder.aws.com" target="_blank" rel="noopener">Open Builder Center</a>
+        </div>
+      </div>
+      <div class="sheet">
+        <span class="tag">Voucher at 21</span>
+        <h2>Your badge tracker</h2>
+        <div class="board" id="board"></div>
+        <div class="meter">
+          <div class="meter-top"><span id="count" aria-live="polite">0 of 21 badges</span><span id="left">21 to go</span></div>
+          <div class="bar" role="progressbar" aria-label="Badge progress" aria-valuemin="0" aria-valuemax="21" aria-valuenow="0" id="bar"><b id="fill"></b></div>
+          <p class="mood" id="mood"></p>
+          <p class="hint">Tap a sticker each time you earn that badge. Saved in this browser.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="stats"><div class="wrap">
+  <div class="stat"><b>21</b><span>badges to collect</span></div>
+  <div class="stat"><b>1</b><span>free certification voucher</span></div>
+  <div class="stat"><b>3</b><span>ways to earn: articles, hackathons, wishes</span></div>
+</div></div>
+
+<main>
+  <section id="why">
+    <div class="wrap">
+      <h2>Four ways Builder Center pays you back</h2>
+      <div class="bento">
+        <article class="card w4" style="--bg:var(--sun);--r:-.6deg">
+          <div class="em"><svg viewBox="0 0 24 24" fill="none" stroke="#1B1140" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v4a2 2 0 0 0 0 4v4H3v-4a2 2 0 0 0 0-4z"/><path d="M14 6v12" stroke-dasharray="2 2.5"/></svg></div><h3>21 badges, one free voucher</h3>
+          <p>Certification exams cost real money. Badges give you a clear, finite goal that ends in a voucher, so the time you spend learning turns into a credential.</p>
+          <span class="do">You: count your badges, finish all 21, claim the voucher</span>
+        </article>
+        <article class="card w2" style="--bg:var(--mint);--r:.8deg">
+          <div class="em"><svg viewBox="0 0 24 24" fill="none" stroke="#1B1140" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg></div><h3>Unique articles</h3>
+          <p>Writing shows you what you don't know yet, and gives recruiters something real to read.</p>
+          <span class="do">You: share one real build</span>
+        </article>
+        <article class="card w2" style="--bg:var(--sky);--r:.6deg">
+          <div class="em"><svg viewBox="0 0 24 24" fill="none" stroke="#1B1140" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H4v1a4 4 0 0 0 4 4M16 6h4v1a4 4 0 0 1-4 4M12 13v4M8 20h8M10 17h4"/></svg></div><h3>Hackathons</h3>
+          <p>A deadline forces you to ship, and you finish with a demo you can show.</p>
+          <span class="do">You: pick, build, submit</span>
+        </article>
+        <article class="card w4" style="--bg:var(--coral);--r:-.7deg">
+          <div class="em"><svg viewBox="0 0 24 24" fill="none" stroke="#1B1140" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><h3>Wishes</h3>
+          <p>Missing a feature? Post a wish so AWS and other builders can see it and back it. You help shape the tools you use every day.</p>
+          <span class="do">You: post a wish, back the ones you want</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles" style="padding-top:0">
+    <div class="wrap split">
+      <div>
+        <h2>Write the article only you can write</h2>
+        <p>Plenty of posts repeat the documentation. The ones people save are about a specific problem someone actually solved. That makes an article unique, and it earns you badges while it helps the next builder.</p>
+        <ul class="checks">
+          <li>Start from a real problem you hit, not a service name.</li>
+          <li>Show your architecture and what it cost to run.</li>
+          <li>Include one thing that failed and how you fixed it.</li>
+          <li>End with steps a reader can repeat today.</li>
+        </ul>
+      </div>
+      <div class="paper" aria-label="Example article outline">
+        <h4>How I cut my S3 bill by 60% with lifecycle rules</h4>
+        <div class="ln" style="width:92%"></div><div class="ln" style="width:76%"></div>
+        <div class="note n1"><b>Your problem</b>Open with the surprise on the invoice.</div>
+        <div class="ln" style="width:88%"></div><div class="ln" style="width:64%"></div>
+        <div class="note n2"><b>Your numbers</b>Before and after, in real figures.</div>
+        <div class="ln" style="width:95%"></div><div class="ln" style="width:52%"></div>
+        <div class="note n3"><b>Your mistake</b>The rule that deleted the wrong prefix.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hackathons" class="dark">
+    <div class="wrap">
+      <h2>Hackathons turn learning into shipping</h2>
+      <p style="margin-top:1.1rem">No team or perfect idea needed. You need a weekend, a theme and the nerve to submit something that works.</p>
+      <ol class="rail">
+        <li style="--c:var(--sun)"><h3>Pick a challenge</h3><p>Choose a theme that matches a service you want to learn.</p></li>
+        <li style="--c:var(--mint)"><h3>Build it on AWS</h3><p>Keep the scope small enough to finish before the deadline.</p></li>
+        <li style="--c:var(--sky)"><h3>Submit your demo</h3><p>Record a short walkthrough and say what it does.</p></li>
+        <li style="--c:var(--coral)"><h3>Share what you learned</h3><p>Turn the build into an article and earn from it twice.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="wishes">
+    <div class="wrap">
+      <h2>Make a wish. Tell AWS what to build next</h2>
+      <p style="margin-top:1.1rem">A wish is a short, specific request. The clearer it is, the easier it is for others to back. Write one below and stick it on the board.</p>
+      <div class="wish-form">
+        <input id="wish-in" type="text" maxlength="90" placeholder="I wish the console could..." aria-label="Your wish">
+        <button class="btn btn-coral" type="button" id="wish-add">⭐ Stick my wish</button>
+      </div>
+      <div class="wishes" id="wishes"></div>
+      <p class="sample">Sample wishes for illustration. Anything you add stays in this browser.</p>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <h2>Questions, answered</h2>
+      <div class="faq">
+        <details><summary>What counts toward the 21 badges?</summary><p>Badges come from activity on Builder Center, such as articles, hackathons and wishes. Check the badge page on Builder Center for the current list and requirements.</p></details>
+        <details><summary>How do I claim the voucher?</summary><p>Once you reach 21 badges, claim it on Builder Center. AWS sets the terms, dates and eligible exams, so read them there before you plan your exam.</p></details>
+        <details><summary>Does this tracker connect to my account?</summary><p>No. It is a personal checklist saved in your browser, so you can see your progress at a glance. Your official badge count lives on Builder Center.</p></details>
+        <details><summary>Where should I start?</summary><p>Pick the easiest badge for you. For many people that is a short article about something they built recently, or a wish for a feature they miss.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="close">
+    <div class="wrap">
+      <h2>Start with badge number one today</h2>
+      <p>Create your profile, pick one task and publish something small. Twenty more follow from there.</p>
+      <div class="cta-row">
+        <a class="btn btn-sun" href="https://builder.aws.com" target="_blank" rel="noopener">Open Builder Center</a>
+        <button class="btn" type="button" data-open>Review the voucher steps</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap foot">
+  <p>Independent showcase. Voucher rules, dates and eligibility are set by AWS. Confirm them on <a href="https://builder.aws.com" target="_blank" rel="noopener">builder.aws.com</a>.</p>
+  <ul><li><a href="#why">Why it helps</a></li><li><a href="#faq">FAQ</a></li><li><a href="https://builder.aws.com" target="_blank" rel="noopener">Builder Center</a></li></ul>
+</div></footer>
+
+<dialog id="voucher" aria-labelledby="v-title">
+  <div class="pop-head">
+    <button class="x" type="button" aria-label="Close" data-close>✕</button>
+    <span class="big" aria-hidden="true">🎟️</span>
+    <h2 id="v-title">21 badges. One free certification voucher.</h2>
+    <p id="v-sub">Finish the Builder Center badge task and AWS covers the cost of a certification exam.</p>
+  </div>
+  <div class="pop-body">
+    <ul class="steps">
+      <li><span>👤</span>Sign in to AWS Builder Center and open your profile.</li>
+      <li><span>🧩</span>Earn badges with articles, hackathons and wishes.</li>
+      <li><span>🎓</span>Reach 21, then claim your free voucher.</li>
+    </ul>
+    <div class="mini"><span id="m-count">0 / 21</span><div class="bar"><b id="m-fill"></b></div></div>
+    <div class="cta-row" style="margin:0">
+      <a class="btn btn-coral" href="https://builder.aws.com" target="_blank" rel="noopener">Open Builder Center</a>
+      <button class="btn" type="button" data-close>Keep tracking</button>
+    </div>
+    <p class="fine">Terms, dates and eligibility are set by AWS. Check Builder Center for the latest rules.</p>
+  </div>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
